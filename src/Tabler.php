@@ -2827,6 +2827,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-arc */
     case BrandArc = 'tabler:brand-arc';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-arch-linux */
+    case BrandArchLinux = 'tabler:brand-arch-linux';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-asana */
     case BrandAsana = 'tabler:brand-asana';
 
@@ -2859,6 +2862,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-bandlab */
     case BrandBandlab = 'tabler:brand-bandlab';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-bash */
+    case BrandBash = 'tabler:brand-bash';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-beats */
     case BrandBeats = 'tabler:brand-beats';
@@ -3109,6 +3115,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-facebook-filled */
     case BrandFacebookFilled = 'tabler:brand-facebook-filled';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-fedora */
+    case BrandFedora = 'tabler:brand-fedora';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-feedly */
     case BrandFeedly = 'tabler:brand-feedly';
 
@@ -3295,6 +3304,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-kako-talk */
     case BrandKakoTalk = 'tabler:brand-kako-talk';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-kali-linux */
+    case BrandKaliLinux = 'tabler:brand-kali-linux';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-kbin */
     case BrandKbin = 'tabler:brand-kbin';
 
@@ -3336,6 +3348,12 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-linqpad */
     case BrandLinqpad = 'tabler:brand-linqpad';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-linux */
+    case BrandLinux = 'tabler:brand-linux';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-linux-mint */
+    case BrandLinuxMint = 'tabler:brand-linux-mint';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-livewire */
     case BrandLivewire = 'tabler:brand-livewire';
@@ -3435,6 +3453,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-nextjs */
     case BrandNextjs = 'tabler:brand-nextjs';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-nginx */
+    case BrandNginx = 'tabler:brand-nginx';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:brand-nodejs */
     case BrandNodejs = 'tabler:brand-nodejs';
@@ -7036,6 +7057,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:congruent-to */
     case CongruentTo = 'tabler:congruent-to';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:conjunction */
+    case Conjunction = 'tabler:conjunction';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:connection */
     case Connection = 'tabler:connection';
 
@@ -9321,6 +9345,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:fall */
     case Fall = 'tabler:fall';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:faucet */
+    case Faucet = 'tabler:faucet';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:favicon */
     case Favicon = 'tabler:favicon';
@@ -12130,6 +12157,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:jump-rope */
     case JumpRope = 'tabler:jump-rope';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:jupiter */
+    case Jupiter = 'tabler:jupiter';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:karate */
     case Karate = 'tabler:karate';
 
@@ -13192,6 +13222,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:luggage-off */
     case LuggageOff = 'tabler:luggage-off';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:lunar-node */
+    case LunarNode = 'tabler:lunar-node';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:lungs */
     case Lungs = 'tabler:lungs';
 
@@ -13770,6 +13803,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:menu-order */
     case MenuOrder = 'tabler:menu-order';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:mercury */
+    case Mercury = 'tabler:mercury';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:mesh */
     case Mesh = 'tabler:mesh';
@@ -14761,6 +14797,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:needle-thread */
     case NeedleThread = 'tabler:needle-thread';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:neptune */
+    case Neptune = 'tabler:neptune';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:network */
     case Network = 'tabler:network';
 
@@ -15270,6 +15309,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:opacity-filled */
     case OpacityFilled = 'tabler:opacity-filled';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:opposition */
+    case Opposition = 'tabler:opposition';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:option */
     case Option = 'tabler:option';
@@ -16339,6 +16381,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:plus-minus */
     case PlusMinus = 'tabler:plus-minus';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:pluto */
+    case Pluto = 'tabler:pluto';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:png */
     case Png = 'tabler:png';
 
@@ -17311,6 +17356,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:satellite-off */
     case SatelliteOff = 'tabler:satellite-off';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:saturn */
+    case Saturn = 'tabler:saturn';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:sausage */
     case Sausage = 'tabler:sausage';
 
@@ -17490,6 +17538,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:selector */
     case Selector = 'tabler:selector';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:self-hosting */
+    case SelfHosting = 'tabler:self-hosting';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:semi-trailer */
     case SemiTrailer = 'tabler:semi-trailer';
@@ -20676,6 +20727,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:upload */
     case Upload = 'tabler:upload';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:uranus */
+    case Uranus = 'tabler:uranus';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:urgent */
     case Urgent = 'tabler:urgent';
