@@ -6364,17 +6364,29 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-ammeter */
     case CircuitAmmeter = 'tabler:circuit-ammeter';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-antenna */
+    case CircuitAntenna = 'tabler:circuit-antenna';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-battery */
     case CircuitBattery = 'tabler:circuit-battery';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-breaker */
+    case CircuitBreaker = 'tabler:circuit-breaker';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-bulb */
     case CircuitBulb = 'tabler:circuit-bulb';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-buzzer */
+    case CircuitBuzzer = 'tabler:circuit-buzzer';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-capacitor */
     case CircuitCapacitor = 'tabler:circuit-capacitor';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-capacitor-polarized */
     case CircuitCapacitorPolarized = 'tabler:circuit-capacitor-polarized';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-capacitor-variable */
+    case CircuitCapacitorVariable = 'tabler:circuit-capacitor-variable';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-cell */
     case CircuitCell = 'tabler:circuit-cell';
@@ -6385,26 +6397,89 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-changeover */
     case CircuitChangeover = 'tabler:circuit-changeover';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-crystal */
+    case CircuitCrystal = 'tabler:circuit-crystal';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-diode */
     case CircuitDiode = 'tabler:circuit-diode';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-diode-schottky */
+    case CircuitDiodeSchottky = 'tabler:circuit-diode-schottky';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-diode-zener */
     case CircuitDiodeZener = 'tabler:circuit-diode-zener';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-fuse */
+    case CircuitFuse = 'tabler:circuit-fuse';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-galvanometer */
+    case CircuitGalvanometer = 'tabler:circuit-galvanometer';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-generator */
+    case CircuitGenerator = 'tabler:circuit-generator';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-ground */
     case CircuitGround = 'tabler:circuit-ground';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-ground-chassis */
+    case CircuitGroundChassis = 'tabler:circuit-ground-chassis';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-ground-digital */
     case CircuitGroundDigital = 'tabler:circuit-ground-digital';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-heater */
+    case CircuitHeater = 'tabler:circuit-heater';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-inductor */
     case CircuitInductor = 'tabler:circuit-inductor';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-inductor-core */
+    case CircuitInductorCore = 'tabler:circuit-inductor-core';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-junction */
+    case CircuitJunction = 'tabler:circuit-junction';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-led */
+    case CircuitLed = 'tabler:circuit-led';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-microphone */
+    case CircuitMicrophone = 'tabler:circuit-microphone';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-mosfet-n */
+    case CircuitMosfetN = 'tabler:circuit-mosfet-n';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-mosfet-p */
+    case CircuitMosfetP = 'tabler:circuit-mosfet-p';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-motor */
     case CircuitMotor = 'tabler:circuit-motor';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-ohmmeter */
+    case CircuitOhmmeter = 'tabler:circuit-ohmmeter';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-opamp */
+    case CircuitOpamp = 'tabler:circuit-opamp';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-oscilloscope */
+    case CircuitOscilloscope = 'tabler:circuit-oscilloscope';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-photodiode */
+    case CircuitPhotodiode = 'tabler:circuit-photodiode';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-photoresistor */
+    case CircuitPhotoresistor = 'tabler:circuit-photoresistor';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-potentiometer */
+    case CircuitPotentiometer = 'tabler:circuit-potentiometer';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-pushbutton */
     case CircuitPushbutton = 'tabler:circuit-pushbutton';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-pushbutton-nc */
+    case CircuitPushbuttonNc = 'tabler:circuit-pushbutton-nc';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-relay */
+    case CircuitRelay = 'tabler:circuit-relay';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-resistor */
     case CircuitResistor = 'tabler:circuit-resistor';
@@ -6412,14 +6487,59 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-resistor-iec */
     case CircuitResistorIec = 'tabler:circuit-resistor-iec';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-resistor-variable */
+    case CircuitResistorVariable = 'tabler:circuit-resistor-variable';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-source-ac */
+    case CircuitSourceAc = 'tabler:circuit-source-ac';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-source-current */
+    case CircuitSourceCurrent = 'tabler:circuit-source-current';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-source-dc */
+    case CircuitSourceDc = 'tabler:circuit-source-dc';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-speaker */
+    case CircuitSpeaker = 'tabler:circuit-speaker';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-switch-closed */
     case CircuitSwitchClosed = 'tabler:circuit-switch-closed';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-switch-dpst */
+    case CircuitSwitchDpst = 'tabler:circuit-switch-dpst';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-switch-open */
     case CircuitSwitchOpen = 'tabler:circuit-switch-open';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-terminal */
+    case CircuitTerminal = 'tabler:circuit-terminal';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-thermistor */
+    case CircuitThermistor = 'tabler:circuit-thermistor';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-thyristor */
+    case CircuitThyristor = 'tabler:circuit-thyristor';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-transformer */
+    case CircuitTransformer = 'tabler:circuit-transformer';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-transistor-npn */
+    case CircuitTransistorNpn = 'tabler:circuit-transistor-npn';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-transistor-pnp */
+    case CircuitTransistorPnp = 'tabler:circuit-transistor-pnp';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-triac */
+    case CircuitTriac = 'tabler:circuit-triac';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-voltmeter */
     case CircuitVoltmeter = 'tabler:circuit-voltmeter';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-wattmeter */
+    case CircuitWattmeter = 'tabler:circuit-wattmeter';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:circuit-wire-crossing */
+    case CircuitWireCrossing = 'tabler:circuit-wire-crossing';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:clear-all */
     case ClearAll = 'tabler:clear-all';
@@ -15571,7 +15691,10 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:pencil-question */
     case PencilQuestion = 'tabler:pencil-question';
 
-    /** @see https://icones.js.org/collection/tabler?icon=tabler:pencil-ruler */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/tabler?icon=tabler:pencil-ruler
+     */
     case PencilRuler = 'tabler:pencil-ruler';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:pencil-search */

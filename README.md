@@ -47,12 +47,12 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `tabler` |
-| Icons | 6,952 |
-| Deprecated icons | 49 (hidden by Iconify, still rendered) |
+| Icons | 6,991 |
+| Deprecated icons | 50 (hidden by Iconify, still rendered) |
 | Author | [Paweł Kuna](https://github.com/tabler/tabler-icons) |
 | License | [MIT](https://github.com/tabler/tabler-icons/blob/master/LICENSE) (`MIT`) |
 | Category | UI 24px |
-| Upstream version | 3.58.0 |
+| Upstream version | 3.59.0 |
 | Grid height | 24px |
 | Colors | Monotone (uses `currentColor`) |
 | Tags | Precise Shapes, Has Padding, Uses Stroke |
