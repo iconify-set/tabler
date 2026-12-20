@@ -1753,6 +1753,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:barcode */
     case Barcode = 'tabler:barcode';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:barcode-bars */
+    case BarcodeBars = 'tabler:barcode-bars';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:barcode-off */
     case BarcodeOff = 'tabler:barcode-off';
 
@@ -2298,6 +2301,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:book-2-filled */
     case Book_2Filled = 'tabler:book-2-filled';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:book-ai */
+    case BookAi = 'tabler:book-ai';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:book-clone */
     case BookClone = 'tabler:book-clone';
@@ -4437,6 +4443,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:calendar */
     case Calendar = 'tabler:calendar';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:calendar-ai */
+    case CalendarAi = 'tabler:calendar-ai';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:calendar-bolt */
     case CalendarBolt = 'tabler:calendar-bolt';
@@ -7783,6 +7792,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:database */
     case Database = 'tabler:database';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:database-ai */
+    case DatabaseAi = 'tabler:database-ai';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:database-bolt */
     case DatabaseBolt = 'tabler:database-bolt';
 
@@ -9379,6 +9391,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:eye-exclamation */
     case EyeExclamation = 'tabler:eye-exclamation';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:eye-file */
+    case EyeFile = 'tabler:eye-file';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:eye-filled */
     case EyeFilled = 'tabler:eye-filled';
 
@@ -9645,6 +9660,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:file-export */
     case FileExport = 'tabler:file-export';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:file-eye */
+    case FileEye = 'tabler:file-eye';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:file-filled */
     case FileFilled = 'tabler:file-filled';
@@ -13039,6 +13057,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:list */
     case List = 'tabler:list';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:list-ai */
+    case ListAi = 'tabler:list-ai';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:list-check */
     case ListCheck = 'tabler:list-check';
 
@@ -14731,6 +14752,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:multiplier-2x */
     case Multiplier_2x = 'tabler:multiplier-2x';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:muscle-bicep */
+    case MuscleBicep = 'tabler:muscle-bicep';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:mushroom */
     case Mushroom = 'tabler:mushroom';
 
@@ -14742,6 +14766,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:music */
     case Music = 'tabler:music';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:music-ai */
+    case MusicAi = 'tabler:music-ai';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:music-bolt */
     case MusicBolt = 'tabler:music-bolt';
@@ -14988,6 +15015,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:notes */
     case Notes = 'tabler:notes';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:notes-ai */
+    case NotesAi = 'tabler:notes-ai';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:notes-filled */
     case NotesFilled = 'tabler:notes-filled';
@@ -16762,6 +16792,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:pyramid-plus */
     case PyramidPlus = 'tabler:pyramid-plus';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:qr-code-frame */
+    case QrCodeFrame = 'tabler:qr-code-frame';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:qrcode */
     case Qrcode = 'tabler:qrcode';
 
@@ -17184,6 +17217,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:robot */
     case Robot = 'tabler:robot';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:robot-ai */
+    case RobotAi = 'tabler:robot-ai';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:robot-face */
     case RobotFace = 'tabler:robot-face';
@@ -17661,6 +17697,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:selector */
     case Selector = 'tabler:selector';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:selector-off */
+    case SelectorOff = 'tabler:selector-off';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:self-hosting */
     case SelfHosting = 'tabler:self-hosting';
@@ -19834,6 +19873,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:table */
     case Table = 'tabler:table';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:table-ai */
+    case TableAi = 'tabler:table-ai';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:table-alias */
     case TableAlias = 'tabler:table-alias';
 
@@ -20160,6 +20202,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:terminal-2-filled */
     case Terminal_2Filled = 'tabler:terminal-2-filled';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:terminal-ai */
+    case TerminalAi = 'tabler:terminal-ai';
 
     /**
      * @deprecated Iconify removed this icon from the set but still serves it.
@@ -20863,6 +20908,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:user */
     case User = 'tabler:user';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:user-ai */
+    case UserAi = 'tabler:user-ai';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:user-bitcoin */
     case UserBitcoin = 'tabler:user-bitcoin';
 
@@ -20976,6 +21024,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:users */
     case Users = 'tabler:users';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:users-ai */
+    case UsersAi = 'tabler:users-ai';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:users-bolt */
     case UsersBolt = 'tabler:users-bolt';
@@ -21543,6 +21594,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:world */
     case World = 'tabler:world';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:world-ai */
+    case WorldAi = 'tabler:world-ai';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:world-bolt */
     case WorldBolt = 'tabler:world-bolt';
