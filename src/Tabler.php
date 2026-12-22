@@ -4150,6 +4150,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:brush-off */
     case BrushOff = 'tabler:brush-off';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:brush-paint */
+    case BrushPaint = 'tabler:brush-paint';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:bubble */
     case Bubble = 'tabler:bubble';
 
@@ -7413,6 +7416,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:credit-card-refund */
     case CreditCardRefund = 'tabler:credit-card-refund';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:creditcard-numbers */
+    case CreditcardNumbers = 'tabler:creditcard-numbers';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:credits */
     case Credits = 'tabler:credits';
@@ -13117,8 +13123,14 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:loader-4 */
     case Loader_4 = 'tabler:loader-4';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:loader-dense */
+    case LoaderDense = 'tabler:loader-dense';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:loader-quarter */
     case LoaderQuarter = 'tabler:loader-quarter';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:loader-slow */
+    case LoaderSlow = 'tabler:loader-slow';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:location */
     case Location = 'tabler:location';
@@ -14674,11 +14686,35 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:moon-filled */
     case MoonFilled = 'tabler:moon-filled';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:moon-first-quarter */
+    case MoonFirstQuarter = 'tabler:moon-first-quarter';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:moon-full */
+    case MoonFull = 'tabler:moon-full';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:moon-last-quarter */
+    case MoonLastQuarter = 'tabler:moon-last-quarter';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:moon-new */
+    case MoonNew = 'tabler:moon-new';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:moon-off */
     case MoonOff = 'tabler:moon-off';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:moon-stars */
     case MoonStars = 'tabler:moon-stars';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:moon-waning-crescent */
+    case MoonWaningCrescent = 'tabler:moon-waning-crescent';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:moon-waning-gibbous */
+    case MoonWaningGibbous = 'tabler:moon-waning-gibbous';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:moon-waxing-crescent */
+    case MoonWaxingCrescent = 'tabler:moon-waxing-crescent';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:moon-waxing-gibbous */
+    case MoonWaxingGibbous = 'tabler:moon-waxing-gibbous';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:moped */
     case Moped = 'tabler:moped';
@@ -15906,6 +15942,9 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:perfume */
     case Perfume = 'tabler:perfume';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:person-mind-body */
+    case PersonMindBody = 'tabler:person-mind-body';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:perspective */
     case Perspective = 'tabler:perspective';
@@ -19636,6 +19675,9 @@ enum Tabler: string
     /** @see https://icones.js.org/collection/tabler?icon=tabler:star-off */
     case StarOff = 'tabler:star-off';
 
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:starburst */
+    case Starburst = 'tabler:starburst';
+
     /** @see https://icones.js.org/collection/tabler?icon=tabler:stars */
     case Stars = 'tabler:stars';
 
@@ -20688,6 +20730,18 @@ enum Tabler: string
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:trash-x-filled */
     case TrashXFilled = 'tabler:trash-x-filled';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:tray-arrow-down */
+    case TrayArrowDown = 'tabler:tray-arrow-down';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:tray-arrow-up */
+    case TrayArrowUp = 'tabler:tray-arrow-up';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:tray-empty */
+    case TrayEmpty = 'tabler:tray-empty';
+
+    /** @see https://icones.js.org/collection/tabler?icon=tabler:tray-filled */
+    case TrayFilled = 'tabler:tray-filled';
 
     /** @see https://icones.js.org/collection/tabler?icon=tabler:treadmill */
     case Treadmill = 'tabler:treadmill';
